@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import langgraph; import langchain; import dotenv; print\\('All deps OK'\\)\")",
+      "Bash(python agent/editor_reviewer_orchestrator.py)",
+      "Bash(python -c \"from langgraph.prebuilt import create_react_agent; print\\('create_react_agent available'\\)\")",
+      "Bash(python -c \"from langgraph.prebuilt import create_react_agent; help\\(create_react_agent\\)\")",
+      "Bash(python -c \"from langchain.agents import create_agent; print\\('create_agent available'\\)\")",
+      "Bash(python -c \"import langgraph; print\\('langgraph version:', langgraph.__version__\\)\")",
+      "Bash(python -c \"import langchain; print\\('langchain version:', langchain.__version__\\)\")",
+      "Bash(python -c \"from langchain.agents import create_agent; help\\(create_agent\\)\")",
+      "Bash(python -c \"from skill.news_editor.news_editor import run_editor; from skill.news_reviewer.news_reviewer import run_reviewer; print\\('Imports OK'\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"from skill.news_reviewer.news_reviewer import run_reviewer; print\\('Import OK'\\)\")",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(pip list *)",
+      "Bash(echo \"EXIT CODE: $?\")",
+      "Bash(git -C \"D:/dingding_download/apitest/more_agent/\" remote -v)",
+      "Bash(git *)"
+    ]
+  }
+}
