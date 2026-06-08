@@ -17,7 +17,12 @@
       "Bash(pip list *)",
       "Bash(echo \"EXIT CODE: $?\")",
       "Bash(git -C \"D:/dingding_download/apitest/more_agent/\" remote -v)",
-      "Bash(git *)"
-    ]
+      "Bash(git *)",
+      "Bash(reg query *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP status: %{http_code}, time: %{time_total}s\" --connect-timeout 5 http://127.0.0.1:7879)",
+      "Bash(curl -s -o /dev/null -w \"HTTP status: %{http_code}\\\\n\" --connect-timeout 5 -x http://127.0.0.1:7879 https://github.com)",
+      "Bash(curl *)"
+    ],
+    "thinking": false
   }
 }

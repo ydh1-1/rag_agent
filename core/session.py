@@ -1,4 +1,4 @@
-from langchain_core.chat_history import InMemoryChatMessageHistory
+﻿from langchain_core.chat_history import InMemoryChatMessageHistory
 
 # 全局字典，存放不同用户的聊天记录（生产环境可换成 Redis）
 session_store = {}
